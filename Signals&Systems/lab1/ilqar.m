@@ -1,4 +1,4 @@
-clc
+clc;
 step=0.0002; %step
 t=0:step:0.02;
 x=cos(2*pi*100*t)+cos(2*pi*200*t);
